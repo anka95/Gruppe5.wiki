@@ -4,4 +4,3 @@
 - Preis ändern
 - Bild hochladen
 - Standort ändern
-- 
